@@ -1,3 +1,5 @@
+Podemos trocar os planos de gratuito para premium.
+
 ## Interface
 
 <div align="center">
