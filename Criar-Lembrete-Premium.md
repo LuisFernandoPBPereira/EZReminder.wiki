@@ -1,3 +1,13 @@
+Na tela de criar lembrete premium, devemos passar as seguintes informações:
+
+- Nome do lembrete
+- Descrição do lembrete
+- Tipo do lembrete
+- Escolher a cor do lembrete
+- Escolher horário
+- Escolher data
+- Localização (Opcional)
+
 ## Interface
 
 <div align="center">
