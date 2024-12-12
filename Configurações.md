@@ -1,3 +1,5 @@
+Podemos visualizar o plano atual, testar um exemplo de notificação e deslogar da sua conta.
+
 ## Interface
 
 <div align="center">
