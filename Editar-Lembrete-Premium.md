@@ -1,3 +1,5 @@
+Podemos editar todos os itens do lembrete, até excluí-lo
+
 ## Interface
 
 <div align="center">
