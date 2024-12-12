@@ -5,7 +5,5 @@ Mais abaixo, temos um botão flutuante no canto inferior direito, que é o botã
 ## Interface
 
 <div align="center">
-
-![image](https://github.com/user-attachments/assets/95bae487-2b15-43f6-be29-1d21569bf3e0)
-
+<img src="https://github.com/user-attachments/assets/fe026849-5420-4efe-9a0d-7910c31d276e" height="1000px">
 </div>
